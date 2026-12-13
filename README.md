@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4edcff,100:a982ff&height=180&section=header&text=Ibrahim%20Qutishat&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=XR%20Developer%20%E2%80%A2%20VR%20%2F%20AR%20%2F%20MR%20%E2%80%A2%20Unity%20%26%20C%23&descAlignY=58&descSize=17" width="100%" alt="Ibrahim Qutishat — XR Developer" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4edcff,100:a982ff&height=180&section=header&text=Ibrahim%20Qutishat&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=XR%20Developer%20%E2%80%A2%20VR%20%2F%20AR%20%2F%20MR%20%E2%80%A2%20Unity%20%E2%80%A2%20C%23&descAlignY=58&descSize=17" width="100%" alt="Ibrahim Qutishat — XR Developer" />
 <a href="https://ibrahimqutishat.github.io/portfolio/">
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=4EDCFF&center=true&vCenter=true&width=560&lines=Building+worlds+you+can+step+into.;Physics-based+VR+interactions;Mixed+Reality+with+Passthrough;72%2B+FPS+on+Meta+Quest" alt="Typing intro" />
 </a>
